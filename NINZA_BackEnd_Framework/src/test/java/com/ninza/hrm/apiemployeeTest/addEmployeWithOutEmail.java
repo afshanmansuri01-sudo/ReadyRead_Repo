@@ -14,13 +14,13 @@ import io.restassured.http.ContentType;
 
 public class addEmployeWithOutEmail {
 	@Test
-	public void addEmployeeTest() {
+	public void addEmployeeTest() throws InterruptedException {
 		//crete an object to pojo
 				Random random= new Random();
 				int ranNum=random.nextInt(5000);
 				String projectName="Airtel_"+ranNum;
 				String username="user_"+ranNum;
-						
+					Thread.sleep(2000);	
 				
 				
 				//API-01 add a project inside the server
